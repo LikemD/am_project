@@ -6,7 +6,16 @@ public class ButtonHandlers : MonoBehaviour
 {
     [SerializeField] GameObject StartScreen;
     [SerializeField] GameObject LOScreen;
-    [SerializeField] GameObject[] pages;
+    [SerializeField] GameObject[] pages; // first 4 pages for render texture approach. last 4 pages for canvas approach
+
+    void Start()
+    {
+        if (Application.platform == RuntimePlatform.Android)
+        {
+            if (StartScreen.activeInHierarchy) StartScreen.SetActive(false);
+            if (LOScreen.activeInHierarchy) LOScreen.SetActive(false);
+        }
+    }
 
 
     public void handleExplore3DPrinterButtonClick()
@@ -33,26 +42,8 @@ public class ButtonHandlers : MonoBehaviour
 
     public void switchPage(int from, int to)
     {
-        if (from == 0)
-        {
-            StartScreen.SetActive(false);
-            pages[0].SetActive(false);
-            LOScreen.SetActive(true);
-            pages[to].SetActive(true);
-        }
-        else if (to == 0)
-        {
-            LOScreen.SetActive(false);
-            pages[from].SetActive(false);
-            StartScreen.SetActive(true);
-            pages[0].SetActive(true);
-        }
-        else
-        {
-            pages[from].SetActive(false);
-            pages[to].SetActive(true);
-
-        }
+        pages[from].SetActive(false);
+        pages[to].SetActive(true);
     }
 
 }

@@ -1,0 +1,62 @@
+[
+  {
+    "Mesh": "Gantry",
+    "Name": "Gantry",
+    "Function": "Framework that holds the moving parts of the printer. It is the part that moves the extruder left, right, forward or backward across the build area. Think of it like the tracks on which the 'pen' of the printer runs to draw your object, layer by layer."
+  },
+  /**{
+    "Mesh": "Control Screen Instance",
+    "Name": "Control Screen",
+    "Function": "Displays the printer’s interface, allowing users to view status updates, navigate menus, start or stop prints, and monitor progress."
+  },
+  {
+    "Mesh": "Control Panel Buttons Instance",
+    "Name": "Control Panel Buttons",
+    "Function": "Used to interact with the Control Screen. It allows users to make selections, navigate through options, and issue commands like \"load filament\" or \"preheat extruder.\""
+  },**/
+  {
+    "Mesh": "Control Display And Buttons",
+    "Name": "Control Panel",
+    "Function": "Consists of the LCD screen and navigation buttons, usually located on the front of the printer. You use it to start prints, load filament and change other printer settings. It is your main dashboard for communicating with the printer."
+  },
+  {
+    "Mesh": "Extruder",
+    "Name": "Extruder",
+    "Function": "This is the heart of the printer. It melts plastic filament and lays it down layer by layer to build your 3D object. Imagine it like a hot glue gun, but much more precise."
+  },
+  {
+    "Mesh": "Extruder Cable",
+    "Name": "Extruder Cable",
+    "Function": "The bundle of wires that connects the extruder to the printer's electronics. It delivers power and signals to the extruder's heater, motor, and sensor. Without it, the extruder wouldn't know when to move or how hot to get."
+  },
+  {
+    "Mesh": "Filament Guide",
+    "Name": "Filament Guide",
+    "Function": "A small tube that directs the filament from the spool into the extruder. It keeps the filament from tangling and makes sure it feeds smoothly. Think of it like a straw guiding the platic right where it needs to go"
+  },
+  {
+    "Mesh": "Build Plate",
+    "Name": "Build Plate",
+    "Function": "The flat surface where your object is printed. The first layer of your print sticks to the build plate, so having it level is very important. On many printers, it is removable so you can carefully take off your finished prints"
+  },
+  {
+    "Mesh": "Built Platform",
+    "Name": "Build Platform",
+    "Function": "The entire assembly that holds the build plate. It moves up and down (on the z-axis) during printing. Every time the printer finishes a layer, the build platform lowers just a little to make space for the next one."
+  },
+  {
+    "Mesh": "Filament Spool 165 v3",
+    "Name": "Filament Spool",
+    "Function": "The roll of plastic filament that your printer uses as its 'ink'. It is usually mounted on the side or the back of the printer. There are many types of plastic materials for 3D printing (PLA, ABS, Nylon and many others)."
+  },
+  {
+    "Mesh": "Z-Axis Rod",
+    "Name": "Z-Axis Rod",
+    "Function": "A long threaded rod that controls the up-and-down movement of the build platform. When it rotates, the platform moves slightly lower to add the next layer. This is how the printer builds your object vertically, one layer at a time."
+  },
+  {
+    "Mesh": "Power Switch",
+    "Name": "Power Switch",
+    "Function": "It turns the printer on and off. It is usually located on the side or the back of the printer. Like any machine, always make sure it's switched off before performing maintenance."
+  }
+]

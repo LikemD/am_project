@@ -67,8 +67,10 @@ public struct UiElements
     public TextMeshProUGUI ScoreDescriptionText { get { return scoreDescriptionText; } }
     [SerializeField] Button retryButton;
     public Button RetryButton { get { return retryButton; } }
-    [SerializeField] Button mainMenuButton;
-    public Button MainMenuButton { get { return mainMenuButton; } }
+    [SerializeField] Button gameMainMenuButton;
+    public Button GameMainMenuButton { get { return gameMainMenuButton; } }
+    [SerializeField] Button resolutionMainMenuButton;
+    public Button ResolutionMainMenuButton { get { return resolutionMainMenuButton; } }
 }
 
 public class AssessmentUI : MonoBehaviour
@@ -93,15 +95,6 @@ public class AssessmentUI : MonoBehaviour
     void Start()
     {
         answerResolutionStateParameterHash = Animator.StringToHash("ScreenState");
-        uiElements.RetryButton.onClick.AddListener(() =>
-        {
-            evnt.ResetGame();
-        });
-
-        uiElements.MainMenuButton.onClick.AddListener(() =>
-        {
-            evnt.ResetGame();
-        });
     }
 
     void OnEnable()
@@ -115,7 +108,14 @@ public class AssessmentUI : MonoBehaviour
         // subscribe to answer resolution display event
         evnt.DisplayAnswerResolutionScreen += DisplayAnswerResolutionScreen;
 
-        evnt.ResetGame += ResetGame;
+        evnt.RetryGame += RetryGame;
+
+
+        uiElements.RetryButton.onClick.AddListener(() =>
+        {
+            evnt.ResetGame();
+            evnt.RetryGame();
+        });
     }
 
     void OnDisable()
@@ -129,7 +129,7 @@ public class AssessmentUI : MonoBehaviour
         // unsubscribe from answer resolution display event
         evnt.DisplayAnswerResolutionScreen -= DisplayAnswerResolutionScreen;
 
-        evnt.ResetGame -= ResetGame;
+        evnt.RetryGame -= RetryGame;
     }
 
     void DisplayAnswerResolutionScreen(AssessmentUtils.AnswerResolutionType answerResolutionType, int score, int questionsLength)
@@ -204,7 +204,7 @@ public class AssessmentUI : MonoBehaviour
         EraseAnswers();
         float offset = 0 - parameters.Margins;
 
-        for (int i = 0; i < question.Answers.Length; i++)
+        for (int i = 0; i < question.Answers.Count; i++)
         {
             AnswerData newAnswer = (AnswerData)Instantiate(answerPrefab, uiElements.AnswersContentArea);
             newAnswer.UpdateData(question.Answers[i].Text, i);
@@ -230,11 +230,17 @@ public class AssessmentUI : MonoBehaviour
         currentAnswers.Clear();
     }
 
-    void ResetGame()
+    void RetryGame()
     {
         uiElements.ResultsUI.gameObject.SetActive(false);
         uiElements.QnAPage.gameObject.SetActive(false);
         uiElements.StartPage.gameObject.SetActive(true);
+    }
+
+    public void HandleBeginAssessmentClick()
+    {
+        uiElements.StartPage.SetActive(false);
+        uiElements.QnAPage.SetActive(true);
     }
 }
 

@@ -17,6 +17,9 @@ public class AssessmentEvent : ScriptableObject
     public delegate void ResetGameCallback();
     public ResetGameCallback ResetGame;
 
+    public delegate void RetryGameCallback();
+    public RetryGameCallback RetryGame;
+
     public delegate void ScoreUpdatedCallback();
     public ScoreUpdatedCallback ScoreUpdated;
 

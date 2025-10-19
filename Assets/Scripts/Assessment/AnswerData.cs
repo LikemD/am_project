@@ -51,6 +51,7 @@ public class AnswerData : MonoBehaviour
 
     public void SwitchState()
     {
+        Debug.Log("answer");
         Checked = !Checked;
         UpdateUI();
 
@@ -62,10 +63,13 @@ public class AnswerData : MonoBehaviour
 
     public void UpdateUI()
     {
-        if (Checked) {
-        toggle.sprite = checkedToggle;
-        cardBackground.sprite = checkedBG;
-        } else {
+        if (Checked)
+        {
+            toggle.sprite = checkedToggle;
+            cardBackground.sprite = checkedBG;
+        }
+        else
+        {
             toggle.sprite = uncheckedToggle;
             cardBackground.sprite = uncheckedBG;
         }

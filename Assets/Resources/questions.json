@@ -1,0 +1,212 @@
+[
+  {
+    "Question": "Q1: What part of the 3D printer moves the extruder across the X and Y axes?",
+    "Answers": [
+      {
+        "Text": "A) Build plate",
+        "IsCorrect": false
+      },
+      {
+        "Text": "B) Gantry",
+        "IsCorrect": true
+      },
+      {
+        "Text": "C) Filament spool",
+        "IsCorrect": false
+      },
+      {
+        "Text": "D) Z-axis rod",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q2: What is the main function of the extruder?",
+    "Answers": [
+      {
+        "Text": "A) Support the build platform",
+        "IsCorrect": false
+      },
+      {
+        "Text": "B) Store the filament",
+        "IsCorrect": false
+      },
+      {
+        "Text": "C) Heat and deposit melted filament",
+        "IsCorrect": true
+      },
+      {
+        "Text": "D) Move the build plate",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q3: Which part of the 3D printer provides the flat surface where prints are made?",
+    "Answers": [
+      {
+        "Text": "A) Build plate",
+        "IsCorrect": true
+      },
+      {
+        "Text": "B) Control panel",
+        "IsCorrect": false
+      },
+      {
+        "Text": "C) Gantry",
+        "IsCorrect": false
+      },
+      {
+        "Text": "D) Filament guide",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q4: What does the extruder cable do?",
+    "Answers": [
+      {
+        "Text": "A) Holds the build plate in place",
+        "IsCorrect": false
+      },
+      {
+        "Text": "B) Provides power and signals to the extruder",
+        "IsCorrect": true
+      },
+      {
+        "Text": "C) Guides filament into the nozzle",
+        "IsCorrect": false
+      },
+      {
+        "Text": "D) Controls the Z-axis rod",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q5: Where is the filament spool typically located?",
+    "Answers": [
+      {
+        "Text": "A) On the control panel",
+        "IsCorrect": false
+      },
+      {
+        "Text": "B) On the gantry",
+        "IsCorrect": false
+      },
+      {
+        "Text": "C) At the back or side of the printer",
+        "IsCorrect": true
+      },
+      {
+        "Text": "D) On top of the extruder",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q6: What part of the printer directs filament smoothly into the extruder?",
+    "Answers": [
+      {
+        "Text": "A) Build Platform",
+        "IsCorrect": false
+      },
+      {
+        "Text": "B) Filament guide",
+        "IsCorrect": true
+      },
+      {
+        "Text": "C) Control panel",
+        "IsCorrect": false
+      },
+      {
+        "Text": "D) Z-axis rod",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q7: What is the role of the build platform?",
+    "Answers": [
+      {
+        "Text": "A) To move up and down during printing",
+        "IsCorrect": true
+      },
+      {
+        "Text": "B) To heat the filament",
+        "IsCorrect": false
+      },
+      {
+        "Text": "C) To hold the extruder in place",
+        "IsCorrect": false
+      },
+      {
+        "Text": "D) To store the filament spool",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q8: The Z-axis rod controls movement in which direction?",
+    "Answers": [
+      {
+        "Text": "A) Left and right",
+        "IsCorrect": false
+      },
+      {
+        "Text": "B) Forward and backward",
+        "IsCorrect": false
+      },
+      {
+        "Text": "C) Up and down",
+        "IsCorrect": true
+      },
+      {
+        "Text": "D) Diagonal",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q9: Which part of the printer allows you to navigate printer menus and start prints?",
+    "Answers": [
+      {
+        "Text": "A) Control panel",
+        "IsCorrect": true
+      },
+      {
+        "Text": "B) Build plate",
+        "IsCorrect": false
+      },
+      {
+        "Text": "C) Filament guide",
+        "IsCorrect": false
+      },
+      {
+        "Text": "D) Gantry",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Question": "Q10: Which part of the printer turns the printer on and off?",
+    "Answers": [
+      {
+        "Text": "A) LCD screen",
+        "IsCorrect": false
+      },
+      {
+        "Text": "B) Power switch",
+        "IsCorrect": true
+      },
+      {
+        "Text": "C) Extruder cable",
+        "IsCorrect": false
+      },
+      {
+        "Text": " D) Build platform",
+        "IsCorrect": false
+      }
+    ]
+  }
+]

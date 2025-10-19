@@ -1,0 +1,62 @@
+[
+  {
+    "Mesh": "Gantry Instance",
+    "Name": "Gantry",
+    "Function": "Supports and guides the X and Y-axis movement of the extruder. It consists of metal rails and belts that allow the extruder to move horizontally across the build platform with precision."
+  },
+  /**{
+    "Mesh": "Control Screen Instance",
+    "Name": "Control Screen",
+    "Function": "Displays the printer’s interface, allowing users to view status updates, navigate menus, start or stop prints, and monitor progress."
+  },
+  {
+    "Mesh": "Control Panel Buttons Instance",
+    "Name": "Control Panel Buttons",
+    "Function": "Used to interact with the Control Screen. It allows users to make selections, navigate through options, and issue commands like \"load filament\" or \"preheat extruder.\""
+  },**/
+  {
+    "Mesh": "Control Display And Buttons Instance",
+    "Name": "Control Panel",
+    "Function": "Used to interact with the Control Screen. It allows users to make selections, navigate through options, and issue commands like \"load filament\" or \"preheat extruder.\""
+  },
+  {
+    "Mesh": "Extruder Instance",
+    "Name": "Extruder",
+    "Function": "The core component responsible for melting and depositing filament onto the build platform layer by layer. It includes a heating element and a nozzle."
+  },
+  {
+    "Mesh": "Extruder Cable Instance",
+    "Name": "Extruder Cable",
+    "Function": "Provides power and control signals to the extruder. It connects the extruder to the mainboard and enables communication and heating functionality."
+  },
+  {
+    "Mesh": "Filament Guide Instance",
+    "Name": "Filament Guide",
+    "Function": "Directs the filament from the spool to the extruder, ensuring smooth feeding without tangling or unnecessary friction."
+  },
+  {
+    "Mesh": "Build Plate Instance",
+    "Name": "Build Plate",
+    "Function": "The surface on which the 3D print is built. It may be removable and is designed to provide good adhesion for the first layers of a print."
+  },
+  {
+    "Mesh": "Built Platform Instance",
+    "Name": "Build Platform",
+    "Function": "The base structure that supports the build plate. It moves along the Z-axis to allow vertical build-up of layers as the print progresses."
+  },
+  {
+    "Mesh": "Filament Spool 165 v3 Instance",
+    "Name": "Filament Spool",
+    "Function": "The roll of plastic filament used as raw material for 3D printing."
+  },
+  /**{
+    "Mesh": "Filament Spool Holder Instance",
+    "Name": "Filament Spool Holder",
+    "Function": "Mounts the filament spool securely on the printer, allowing it to rotate freely as the filament is fed into the extruder."
+  },**/
+  {
+    "Mesh": "Power Switch Instance",
+    "Name": "Power Switch",
+    "Function": "Mounts the filament spool securely on the printer, allowing it to rotate freely as the filament is fed into the extruder."
+  }
+]
