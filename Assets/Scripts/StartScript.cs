@@ -9,8 +9,8 @@ public class StartScript : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        LOScreen.SetActive(false);
-        StartScreen.SetActive(true);
+        // LOScreen.SetActive(false);
+        // StartScreen.SetActive(true);
     }
 
     // Update is called once per frame

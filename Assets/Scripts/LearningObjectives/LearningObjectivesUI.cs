@@ -55,6 +55,10 @@ public class LearningObjectivesUI : MonoBehaviour
         rt.SetInsetAndSizeFromParentEdge(RectTransform.Edge.Left, 0, rt.rect.width);
         rt.SetInsetAndSizeFromParentEdge(RectTransform.Edge.Top, 0, rt.rect.height);
 
+        // fix card position issue
+        rt.rotation = Quaternion.Euler(0, 90, 0); // rotate the card 90 degrees in the positive y axis
+        rt.anchoredPosition3D = new Vector3(rt.anchoredPosition3D.x, rt.anchoredPosition3D.y, 0); // reposition card on z-axis after rotation
+
         setProgressIndicator();
 
         // disable left nav btn
@@ -98,15 +102,15 @@ public class LearningObjectivesUI : MonoBehaviour
 
         if (curGO != null)
         {
-        // set learning objective card instance with data from the first item in the list
-        var navScript = curGO.GetComponent<LearningObjectiveNavigation>();
+            // set learning objective card instance with data from the first item in the list
+            var navScript = curGO.GetComponent<LearningObjectiveNavigation>();
 
-        navScript.Bind(LearningObjectives[LOIndex]);
+            navScript.Bind(LearningObjectives[LOIndex]);
 
-        disableNavButton(LeftNavButton, LeftNavImage);
-        enableNavButton(RightNavButton, RightNavImage);
+            disableNavButton(LeftNavButton, LeftNavImage);
+            enableNavButton(RightNavButton, RightNavImage);
 
-        setProgressIndicator();
+            setProgressIndicator();
         }
     }
 

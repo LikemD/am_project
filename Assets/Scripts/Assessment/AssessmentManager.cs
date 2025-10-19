@@ -1,5 +1,7 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using Newtonsoft.Json;
 using UnityEngine;
 
 public class AssessmentManager : MonoBehaviour
@@ -45,7 +47,6 @@ public class AssessmentManager : MonoBehaviour
     {
         if (PickedAnswer != null)
         {
-
             bool isCorrect = MarkAnswer();
             if (isCorrect) UpdateScore();
 
@@ -102,14 +103,16 @@ public class AssessmentManager : MonoBehaviour
 
     void LoadQuestions()
     {
-        Object[] objs = Resources.LoadAll("Questions", typeof(QuestionSO));
-        _questions = new QuestionSO[objs.Length];
-
-        for (var i = 0; i < objs.Length; i++)
+        TextAsset jsonFile = Resources.Load<TextAsset>("questions");
+        if (jsonFile != null)
         {
-            _questions[i] = (QuestionSO)objs[i];
+            List<QuestionSO> ql = JsonConvert.DeserializeObject<List<QuestionSO>>(jsonFile.text);
+            _questions = new QuestionSO[ql.Count];
+            for (var i = 0; i < ql.Count; i++)
+            {
+                _questions[i] = ql[i];
+            }
         }
-
     }
 
     public bool MarkAnswer()
@@ -117,7 +120,7 @@ public class AssessmentManager : MonoBehaviour
         return PickedAnswer.AnswerIndex == Questions[currentQuestionIndex].GetCorrectAnswer();
     }
 
-    void ResetGame()
+    public void ResetGame()
     {
         UpdateAnswer(null);
         FinishedQuestions.Clear();
